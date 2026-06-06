@@ -7,7 +7,7 @@ function Navbar() {
       style={{backgroundcolor:"#FFF"}}>
         <div class="container p-2">
           <Link class="navbar-brand" to="/">
-            <img src="media/Moneywise.png" alt="logo" style={{width:"25%"}}></img>
+            <img src={`${process.env.PUBLIC_URL}/media/Moneywise.png`} alt="logo" style={{width:"25%"}}></img>
           </Link>
           <button
             class="navbar-toggler"

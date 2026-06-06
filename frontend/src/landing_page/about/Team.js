@@ -8,7 +8,7 @@ function Team(){
       </div>
        <div className="row " style={{fontSize:"1.2em"}}>
          <div className="col-6 p-3 text-muted text-center ">
-         <img src="media/nithinKamath.jpg"
+         <img src={`${process.env.PUBLIC_URL}/media/nithinKamath.jpg`} 
           style={{borderRadius:"100%",width:"50%"}}>
           </img>
           <h4 className="mt-5">Nithin Kamath</h4>

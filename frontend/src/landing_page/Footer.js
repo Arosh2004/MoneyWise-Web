@@ -6,8 +6,8 @@ function Footer() {
      <div className='container border-top mt-5'>
      <div className='row mt-5'>
         <div className='col'>
-          <img src='media/logo.svg' style={{width:"50%"}}></img>
-          <p className="tect-muted"style={{}}>© 2010 - 2025, Zerodha Broking Ltd.
+          <img src={`${process.env.PUBLIC_URL}/media/Moneywise.png`} style={{width:"50%"}} alt="Zerodha Logo" />
+          <p className="text-muted"style={{}}>© 2010 - 2025, Zerodha Broking Ltd.
 
 All rights reserved.</p>
         </div>

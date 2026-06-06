@@ -31,10 +31,10 @@ function LeftSection({
           </div>
           <div className="mt-3">
             <a href={googlePlay}>
-              <img src="media/googlePlayBadge.svg"></img>
+              <img src={`${process.env.PUBLIC_URL}/media/googlePlayBadge.svg`} alt="Google Play" />
             </a>
             <a href={appStore} style={{ marginLeft: "20px" }}>
-              <img src="media/appstoreBadge.svg"></img>
+              <img src={`${process.env.PUBLIC_URL}/media/appstoreBadge.svg`} alt="App Store" />
             </a>
           </div>
         </div>
